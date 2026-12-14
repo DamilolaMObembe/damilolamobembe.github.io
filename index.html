@@ -126,6 +126,16 @@ h2{font-size:clamp(28px,3.6vw,38px);line-height:1.15;font-weight:700;margin-bott
 .price{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;border-radius:8px;padding:4px 12px;font-size:15px;margin-bottom:12px}
 .links a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:#fff;font-weight:500}
 .links a:hover{border-color:var(--blue)}
+#resources{background:linear-gradient(160deg,#13263b 0%,var(--navy) 70%);color:#fff}
+#resources h2{color:#fff}
+#resources .lead{color:#c9d6e6}
+#resources .links a{border:none;color:#fff;font-weight:600;padding:22px 22px;min-height:92px;transition:transform .15s ease}
+#resources .links a:hover{transform:translateY(-2px)}
+#resources .links a small{color:inherit;opacity:.85;font-weight:500;white-space:nowrap;margin-left:12px}
+#resources .links a.t-gold{background:var(--gold);color:var(--navy)}
+#resources .links a.t-wine{background:var(--wine)}
+#resources .links a.t-green{background:#1f8a4c}
+#resources .links a.t-blue{background:var(--blue);color:var(--navy)}
 .links a small{color:var(--muted);font-weight:400}
 .next{background:var(--wine);color:#fff;border-radius:18px;padding:40px;text-align:center}
 .next h2{color:#fff}
@@ -245,17 +255,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 
-<section id="resources" class="alt">
+<section id="resources">
   <div class="wrap">
     <h2>Free resources, writing and video</h2>
     <p class="lead">Start with the free templates. Follow along as I write about what the AI business analyst role really demands.</p>
     <div class="grid g3 links" style="margin-top:30px">
-      <a href="https://damilolamobembe.notion.site/42aa76efa8758131ace9e7b765ab2a7f">Free templates <small>Notion →</small></a>
-      <a href="https://damilolamobembe.substack.com">Articles <small>Substack →</small></a>
-      <a href="https://www.youtube.com/@DamilolaMObembe">Videos <small>YouTube →</small></a>
-      <a href="https://github.com/DamilolaMObembe/process-decomposition-to-atomic-tasks">Process decomposition to atomic tasks <small>GitHub →</small></a>
-      <a href="https://github.com/DamilolaMObembe">All my work <small>GitHub →</small></a>
-      <a href="https://www.linkedin.com/in/damilola-m-obembe/">Weekly quizzes and posts <small>LinkedIn →</small></a>
+      <a class="t-gold" href="https://damilolamobembe.notion.site/42aa76efa8758131ace9e7b765ab2a7f">Free templates <small>Notion →</small></a>
+      <a class="t-wine" href="https://damilolamobembe.substack.com">Articles <small>Substack →</small></a>
+      <a class="t-green" href="https://www.youtube.com/@DamilolaMObembe">Videos <small>YouTube →</small></a>
+      <a class="t-blue" href="https://github.com/DamilolaMObembe/process-decomposition-to-atomic-tasks">Process decomposition to atomic tasks <small>GitHub →</small></a>
+      <a class="t-wine" href="https://github.com/DamilolaMObembe">All my work <small>GitHub →</small></a>
+      <a class="t-gold" href="https://www.linkedin.com/in/damilola-m-obembe/">Weekly quizzes and posts <small>LinkedIn →</small></a>
     </div>
   </div>
 </section>
